@@ -349,6 +349,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [ViewDNS.info](https://viewdns.info/) - A web-based toolkit offering over 25 DNS and network intelligence tools for reconnaissance, diagnostics, and research
 - [dnsaudit.io](https://dnsaudit.io/) - Find DNS misconfigurations, risks and security gaps
 - [WebToolBench DNS Checker](https://www.webtoolbench.com/dns-checker) - Free DNS lookup for A, MX, TXT, NS, CNAME, SOA and CAA records, queried live from the authoritative nameservers
+- [12happy DNS Propagation Checker](https://www.12hpy.com/tools/dns-propagation-checker?utm_source=hacker-search-engines&utm_medium=github-list) - Compare a domain's records from its nameservers with Google, Cloudflare and Quad9 answers from New York, Amsterdam and Tel Aviv
 
 ### Certificates
 
