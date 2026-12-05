@@ -349,6 +349,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [ViewDNS.info](https://viewdns.info/) - A web-based toolkit offering over 25 DNS and network intelligence tools for reconnaissance, diagnostics, and research
 - [dnsaudit.io](https://dnsaudit.io/) - Find DNS misconfigurations, risks and security gaps
 - [WebToolBench DNS Checker](https://www.webtoolbench.com/dns-checker) - Free DNS lookup for A, MX, TXT, NS, CNAME, SOA and CAA records, queried live from the authoritative nameservers
+- [mailpassed](https://mailpassed.com/) - Free SPF, DKIM and DMARC checker that reads a domain's live DNS and shows the exact records to fix
 
 ### Certificates
 
