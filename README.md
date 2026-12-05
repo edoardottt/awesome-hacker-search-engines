@@ -302,6 +302,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [NetAPI](https://netapi.com/) - Download domain lists, WHOIS and DNS datasets and newly registered domains, manually or via API
 - [Profundis](https://profundis.io/tools/subdomains) - Find subdomains from indexed DNS records, with downloadable results and API access
 - [PendingDelete.net](https://pendingdelete.net/) - Search domains in redemption and pending delete, with registry-confirmed drop times, WHOIS/RDAP lookups and free daily drop lists
+- [SpecStream Backlink Checker](https://specstream.ai/tools/backlink-checker) - Look up the backlinks of a domain, or the authority, global rank and referring domains of up to 50 domains at once, from a link index of 223.9M domains
 
 ### URLs
 
