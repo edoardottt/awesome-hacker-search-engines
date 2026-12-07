@@ -351,6 +351,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [ViewDNS.info](https://viewdns.info/) - A web-based toolkit offering over 25 DNS and network intelligence tools for reconnaissance, diagnostics, and research
 - [dnsaudit.io](https://dnsaudit.io/) - Find DNS misconfigurations, risks and security gaps
 - [WebToolBench DNS Checker](https://www.webtoolbench.com/dns-checker) - Free DNS lookup for A, MX, TXT, NS, CNAME, SOA and CAA records, queried live from the authoritative nameservers
+- [Pharos Email Domain Health](https://pharos.email/tools/domain-health) - Check SPF, DKIM, DMARC, BIMI, MX and reverse DNS records of a domain in one pass
 
 ### Certificates
 
