@@ -657,6 +657,7 @@ These can be useful for osint and social engineering.
 - [AlleCam](https://www.allecam.com/) - Webcam live from Europe and the whole world
 - [WXYZ Webcams](https://wxyzwebcams.com/) - Real-time webcams
 - [LiveTrafficCam](https://livetrafficcam.com/) - Directory of US state DOT traffic cameras, each checked for a live image
+- [OsirisAI](https://osirisai.live/) - Track live aircraft, satellites, and worldwide CCTV cameras on a 3D globe
 
 ### Crypto
 
