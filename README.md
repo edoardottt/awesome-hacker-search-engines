@@ -72,6 +72,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 
 ### Vulnerabilities
 
+- [OLEG x402 Security & Verification APIs](https://x402.fored.id/) - Pay-per-call (Base USDC / x402 v2) & MCP server for live DNS/TLS, HTTP security headers, CSP, CORS, RDAP, OSV CVE, and GitHub supply-chain audits with free sample previews.
 - [NIST NVD](https://nvd.nist.gov/vuln/search) - US National Vulnerability Database
 - [MITRE CVE](https://cve.mitre.org/cve/search_cve_list.html) - Identify, define, and catalog publicly disclosed cybersecurity vulnerabilities
 - [GitHub Advisory Database](https://github.com/advisories) - Security vulnerability database inclusive of CVEs and GitHub originated security advisories
