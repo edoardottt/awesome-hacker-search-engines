@@ -321,6 +321,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [TinyScan](https://www.tiny-scan.com/) - Effortlessly Dive into URL Details
 - [urldna.io](https://urldna.io/) - Unleash website insights! urldna.io analyzes data, monitors brands and exposes security risks
 - [ScanMalware](https://scanmalware.com/) - Scans URLs in a sandboxed browser and indexes the results for search by domain, IP, ASN, JARM and favicon hash
+- [Scanify](https://scanify.to/) - Online scanner for links, files and IP addresses: follows redirects, screenshots the page in a sandboxed browser and checks files with ClamAV and 10,000+ YARA rules
 
 ### DNS
 
