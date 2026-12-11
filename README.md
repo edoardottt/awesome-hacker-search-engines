@@ -251,6 +251,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [Predicta Search](https://www.predictasearch.com/) - Reverse lookup search engine for email and phone numbers
 - [Infoga.io](https://www.infoga.io/) - Find out all email for a certain domain using search engines
 - [icypeas](https://www.icypeas.com/) - Find and verify professional email addresses, enrich leads with accurate data, and identify LinkedIn profiles at scale
+- [Opsis](https://useopsis.com/) - Find accounts linked to an email address
 
 ### Domains
 
@@ -302,6 +303,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [NetAPI](https://netapi.com/) - Download domain lists, WHOIS and DNS datasets and newly registered domains, manually or via API
 - [Profundis](https://profundis.io/tools/subdomains) - Find subdomains from indexed DNS records, with downloadable results and API access
 - [PendingDelete.net](https://pendingdelete.net/) - Search domains in redemption and pending delete, with registry-confirmed drop times, WHOIS/RDAP lookups and free daily drop lists
+- [Karma.Domains](https://karma.domains/) - Search 13M+ expired, auction and backorder domains from 40 sources, with Wayback Machine history, WHOIS, DNS and domain age lookups
 
 ### URLs
 
@@ -349,6 +351,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [ViewDNS.info](https://viewdns.info/) - A web-based toolkit offering over 25 DNS and network intelligence tools for reconnaissance, diagnostics, and research
 - [dnsaudit.io](https://dnsaudit.io/) - Find DNS misconfigurations, risks and security gaps
 - [WebToolBench DNS Checker](https://www.webtoolbench.com/dns-checker) - Free DNS lookup for A, MX, TXT, NS, CNAME, SOA and CAA records, queried live from the authoritative nameservers
+- [Pharos Email Domain Health](https://pharos.email/tools/domain-health) - Check SPF, DKIM, DMARC, BIMI, MX and reverse DNS records of a domain in one pass
 
 ### Certificates
 
@@ -402,6 +405,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [InfoStealers.info](https://infostealers.info/) - OSINT made simple. Instant insights from Infostealer data
 - [NiamonX PwnedLookup](https://niamonx.io/) - AI-powered platform for credential leak monitoring, infostealer intelligence and breach investigations
 - [Lunar Cyber](https://lunarcyber.com/) - Free, enterprise-grade, compromised-credentials monitoring platform, available to every company
+- [BreachDetect](https://breachdetect.net/) - Stealer-log and data breach search for companies by email, domain, username, password, IP or website, with a free no-signup domain check
 
 ### Leaks
 
@@ -518,6 +522,7 @@ These can be useful for osint and social engineering.
 - [Image Identify](https://www.imageidentify.com/) - Image recognition site, just drag your image & identify
 - [ScamDigger](https://www.scamdigger.com/picsearch.php) - You will see if that picture belongs to somebody else, was used by somebody else, already scamlisted, etc
 - [metadataremover.ai](https://metadataremover.ai/) - Remove supported EXIF, GPS, XMP, IPTC and AI metadata from JPG, PNG and WebP images directly in your browser
+- [Video Reverse Search](https://videoreversesearch.com/) - Extract frames from a video or use a screenshot to find pages that contain matching imagery
 - [SauceMatch](https://saucematch.com/) - Reverse video search over its own index of adult video: finds the source video of a screenshot, GIF or clip and scores each match 0-100 (18+)
 
 ### Threat Intelligence
@@ -653,6 +658,7 @@ These can be useful for osint and social engineering.
 - [AlleCam](https://www.allecam.com/) - Webcam live from Europe and the whole world
 - [WXYZ Webcams](https://wxyzwebcams.com/) - Real-time webcams
 - [LiveTrafficCam](https://livetrafficcam.com/) - Directory of US state DOT traffic cameras, each checked for a live image
+- [OsirisAI](https://osirisai.live/) - Track live aircraft, satellites, and worldwide CCTV cameras on a 3D globe
 
 ### Crypto
 
@@ -663,6 +669,7 @@ These can be useful for osint and social engineering.
 - [FreezeRadar](https://freezeradar.com/) - Real-time wallet risk intelligence for freezeable assets across Ethereum, Tron, BSC, and Polygon
 - [SoChain](https://sochain.com/) - Block explorer and API for Bitcoin, Litecoin, Dogecoin and Zcash: addresses, transactions and blocks, free keyless lookups
 - [Chainalysis](https://www.chainalysis.com/) - Investigate illicit activity, manage risk exposure, prevent fraud, and secure protocols with the industry’s most trusted blockchain intelligence
+- [XMRList AML Check](https://xmrlist.com/tools/aml-check) - Free check of an address or transaction on Bitcoin, Ethereum, TRON, BSC, Base and other chains against OFAC sanctions and USDT/USDC freezes, no account required
 
 ### People
 
@@ -703,6 +710,7 @@ These can be useful for osint and social engineering.
 - [aifacesearch.net](https://aifacesearch.net/) - Photo-based face search with possible visual matches and source links
 - [TwitterAPI.io](https://twitterapi.io/) - Search public X (Twitter) posts by keyword, user and date, and look up public profiles, followers and followings
 - [twtData](https://twtdata.com/) - Export the followers, following and tweets of public X (Twitter) accounts to CSV, by handle, keyword or hashtag
+- [Face2social](https://face2social.com/) - Face recognition search engine that finds matching public profiles on Instagram, Facebook, TikTok and X
 - [LinkedIn People Search API](https://apify.com/johnvc/linkedin-people-search-api) - Search public LinkedIn profiles by name, title, company or location and get results as JSON
 
 ### Vehicle
