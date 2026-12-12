@@ -88,7 +88,6 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [Aqua Vulnerability Database](https://avd.aquasec.com/) - Vulnerabilities and weaknesses in open source applications and cloud native infrastructure
 - [Vulmon](https://vulmon.com/) - Vulnerability and exploit search engine
 - [VulDB](https://vuldb.com/) - Number one vulnerability database
-- [ScanFactory](https://in.scanfactory.io/cvemon.html) - Realtime Security Monitoring
 - [Trend Micro Zero Day Initiative](https://www.zerodayinitiative.com/advisories/published/) - Publicly disclosed vulnerabilities discovered by Zero Day Initiative researchers
 - [Google Project Zero](https://bugs.chromium.org/p/project-zero/issues/list?can=1&q=&sort=-id&colspec=ID%20Type%20Status%20Priority%20Milestone%20Owner%20Summary) - Vulnerabilities including Zero Days
 - [Trickest CVE Repository](https://github.com/trickest/cve) - Gather and update all available and newest CVEs with their PoC
@@ -160,13 +159,11 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [Censys ASM](https://censys.io/) - Attack Surface Management Solutions
 - [RedHunt Labs](https://redhuntlabs.com/) - Discover your Attack Surface, Continuously
 - [SecurityTrails](https://securitytrails.com/) - The Total Internet Inventory
-- [overcast-security.com](https://overcast-security.com/) - We make tracking your external attack surface easy
 - [IPInfo.io](https://ipinfo.io/) - The trusted source for IP address data
 - [IPData.co](https://ipdata.co/) - IP Geolocation and Threat Intelligence API
 - [NetworksDB](https://networksdb.io/) - Information about the public IPv4 and IPv6 addresses, networks and domains owned by companies and organisations across the world
 - [ASNlookup](https://asnlookup.com/) - Quickly lookup updated information about specific Autonomous System Number (ASN), Organization, CIDR, or registered IP addresses (IPv4 and IPv6) among other relevant data
 - [BGPtools](https://bgp.tools/) - Browse the Internet ecosystem
-- [BGPview](https://bgpview.io/) - Debug and investigate information about IP addresses, ASN, IXs, BGP, ISPs, Prefixes and Domain names
 - [BigDataCloud](https://www.bigdatacloud.com/) - The API provides comprehensive location and network data
 - [RADb](https://www.radb.net/query) - The world's largest public routing registry
 - [Deepinfo](https://www.deepinfo.com/) - Empower your security with the most comprehensive Internet data
@@ -249,7 +246,6 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [ContactOut](https://contactout.com/) - Most accurate email finder for personal and work email outreach
 - [validemail.io](https://validemail.io/) - Validate email addresses for deliverability with our Email Validation API
 - [Predicta Search](https://www.predictasearch.com/) - Reverse lookup search engine for email and phone numbers
-- [Infoga.io](https://www.infoga.io/) - Find out all email for a certain domain using search engines
 - [icypeas](https://www.icypeas.com/) - Find and verify professional email addresses, enrich leads with accurate data, and identify LinkedIn profiles at scale
 - [Opsis](https://useopsis.com/) - Find accounts linked to an email address
 
@@ -296,7 +292,6 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [DomScan](https://domscan.net/tools/security) - Domain intelligence and attack-surface checks across DNS, WHOIS/RDAP, TLS, subdomains, reputation, and typosquatting
 - [CC.LA](https://cc.la) - Free online toolkit for WHOIS, RDAP, DNS, IP WHOIS, SSL certificates, name server history, and network diagnostics (ping/traceroute/MTR)
 - [ctr.name](https://crt.name/) - Give it an apex domain and you get every subdomain on file
-- [Argos OSINT Dominio](https://argos-osint.com/dominio/) - Free unified domain intel dashboard combining WHOIS/RDAP, DoH DNS resolution and subdomain enumeration
 - [MerkleMap](https://www.merklemap.com/) - Discover subdomains and SSL/TLS certificates from Certificate Transparency logs
 - [Fraudpol Scan](https://fraudpol.com/scan) - Find registered lookalike domains of a brand via certificate transparency logs
 - [StackScan](https://www.stackscan.com/) - Search sites by technology, keyword, or the files and assets they serve
@@ -341,7 +336,6 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [dnsrepo.noc.org](https://dnsrepo.noc.org/) - DNS Database Repository Search
 - [DNSSpy](https://dnsspy.io/) - Monitor, validate and verify your DNS configurations
 - [ZETAlytics](https://zetalytics.com/) - We offer unrivalled geographic diversity and exclusive global network visibility in searchable datasets for use by cyber security analysts
-- [360 PassiveDNS.CN](https://passivedns.cn/) - Biggest public available db in China designed for security and research purpose
 - [MXtoolbox](https://mxtoolbox.com/SuperTool.aspx) - All of your MX record, DNS, blacklist and SMTP diagnostics in one integrated tool
 - [NSLookup.io](https://www.nslookup.io/) - Find all DNS records for a domain name using this online tool
 - [Robtex DNS Lookup](https://www.robtex.com/dns-lookup/) - Get detailed information on the nameservers associated with a domain name
@@ -392,11 +386,9 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [crackstation.net](https://crackstation.net/) -Massive pre-computed lookup tables to crack password hashes
 - [HashKiller](https://hashkiller.io/listmanager) - Pre-cracked Hashes, easily searchable
 - [LeakedPassword](https://leakedpassword.com/) - Search across multiple data breaches to see if your pass has been compromised
-- [BugMeNot](https://bugmenot.com/) - Find and share logins
 - [Hashes.com](https://hashes.com/en/decrypt/hash) - Decrypt and crack your MD5, SHA1, SHA256, MySQL, MD5 Email, SHA256 Email, and NTLM hashes for free online
 - [Hashmob](https://hashmob.net/search) - The Largest Password Recovery Community
 - [WhiteIntel](https://whiteintel.io/) - Check if a company or its customers was victim of an information stealer malware
-- [ntlm.pw](https://ntlm.pw/) - Instantly look up NTLM hashes and resolve them to plaintext passwords using our database with 8B+ entries
 - [Hudson Rock](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools) - Use Hudson Rock’s free cybercrime intelligence tools to learn how compromised credentials are impacting your business
 - [hackedlist.io](https://hackedlist.io/) - Enter your domain to find credentials compromised by info-stealer malware
 - [HaveIBeenSold](https://haveibeensold.app/) - Lets you find out whether or not your email has been sold to third parties
@@ -414,7 +406,6 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [Snusbase](https://snusbase.com/) - Stay on top of the latest database breaches
 - [Weleakinfo](https://weleakinfo.io/) - View dehashed breached databases
 - [breachdirectory.org](https://breachdirectory.org/) - Check if your information was exposed in a data breach
-- [BreachForums](https://breachforums.st/) - Breaches, Data leaks, databases and more
 - [Siph0n Breach DB (onionsite)](siphondkh34l5vki.onion/) - Breaches, Data leaks, Exploits
 - [Exposed Forum](https://exposed.vc/) - The premier Databreach discussion & leaks forum
 - [Distributed Denial of Secrets](https://ddosecrets.com/) - Journalist 501(c)(3) non-profit devoted to publishing and archiving leaks
@@ -425,7 +416,6 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [OCCRP Aleph](https://data.occrp.org/) - The global archive of research material for investigative reporting
 - [LeakRadar](https://leakradar.io/) - We collect publicly published infostealer logs so you can quickly check if your email credentials have been compromised
 - [Offshore Leaks](https://offshoreleaks.icij.org/) - Find out who's behind more than 800000 offshore companies, foundations and trusts from ICIJ's investigations
-- [Venacus](https://venacus.com/) - Search across 70+ TB of data breaches and leaked documents
 - [Leaksyr](https://leaksyr.com/) - Enterprise-grade threat intelligence to identify compromised credentials and secure your digital assets against data breaches
 - [CheckLeaked](https://checkleaked.cc/) - Check if an email, username or phone appears in a data breach with sources
 - [XposedOrNot](https://xposedornot.com/) - Free, open-source data breach search: see which known breaches an email appears in and what was exposed
@@ -440,7 +430,6 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [deepweblinks.net](https://deepweblinks.net/) - Onion Links
 - [onionengine.com](https://onionengine.com/) - A search engine for services accessible on the Tor network
 - [OnionLand](https://onionlandsearchengine.net/) - Discover Hidden Services and access to Tor's onion sites
-- [darkwebdaily.live](https://darkwebdaily.live/) - A Smarter Way to Navigate the Darknet
 
 ### Social Networks
 
@@ -494,7 +483,6 @@ These can be useful for osint and social engineering.
 - [ZabaSearch Phone Lookup](https://www.zabasearch.com/reverse-phone-lookup/) - Reverse Phone Lookup Tool Can Uncover Personal Information, Social Media Data, Online Activity, Photos, and More
 - [AnyWho Phone Lookup](https://www.anywho.com/reverse-phone-lookup/) - Find out information associated with a phone number
 - [Radaris Phone Lookup](https://radaris.com/#findPhoneH) - Look up any phone number to see its owner and identify who's calling or texting you
-- [Reverse Phone Lookup](https://www.reversephonecheck.com/) - Reverse phone number lookup with millions of listings including name or address
 
 ### Images
 
@@ -529,7 +517,6 @@ These can be useful for osint and social engineering.
 
 - [MITRE ATT&CK](https://attack.mitre.org/) - Globally-accessible knowledge base of adversary tactics and techniques
 - [PulseDive](https://pulsedive.com/) - Threat intelligence made easy
-- [ThreatCrowd](https://threatcrowd.org/) - A Search Engine for Threats
 - [ThreatMiner](https://www.threatminer.org/) - Data Mining for Threat Intelligence
 - [VirusTotal](https://www.virustotal.com/) - Analyze suspicious files, domains, IPs and URLs to detect malware and other breaches
 - [vx-underground.org](https://vx-underground.org/) - The largest collection of malware source code, samples, and papers on the internet
@@ -546,7 +533,6 @@ These can be useful for osint and social engineering.
 - [VirusShare](https://virusshare.com/) - System currently contains 48 million malware samples
 - [PassiveTotal](https://www.riskiq.com/products/passivetotal/) - Security intelligence that scales security operations and response
 - [malapi.io](https://malapi.io/) - Windows APIs used for malicious purposes
-- [filesec.io](https://filesec.io/) - Latest file extensions being used by attackers
 - [leakix.net](https://leakix.net/) - Search engine indexing public information and an open reporting platform linked to the results
 - [tria.ge](https://tria.ge/s) - Fully automated solution for high-volume malware analysis using advanced sandboxing technology
 - [Polyswarm](https://polyswarm.network/) - Launchpad for new technologies and innovative threat detection methods
@@ -589,7 +575,6 @@ These can be useful for osint and social engineering.
 - [LOFLCAB](https://lofl-project.github.io/) - Document every cmdlet, binary, script, and WMI class that can be used for Living Off the Foreign Land techniques
 - [OpSecFailure](https://opsecfail.github.io/) - Site that lists how individuals messed up their opsec, no personal info is shared on this site
 - [TrailDiscover](https://traildiscover.cloud/) - An evolving repository of CloudTrail events with detailed descriptions, MITRE ATT&CK insights, real-world incidents, references and security implications
-- [scamdb.net](https://www.scamdb.net/) - Report and Search Online Scams
 - [OpenPhish](https://openphish.com/) - Actionable intelligence data on active phishing threats
 - [ThreatIntelligencePlatform.com](https://threatintelligenceplatform.com/) - Data, tool, and API provider that specializes in automated threat detection, security analysis and threat intelligence solutions
 - [Hunt.io](https://hunt.io/) - Service that provides threat intelligence data about observed network scanning and cyberattacks
@@ -603,14 +588,12 @@ These can be useful for osint and social engineering.
 - [ransomlook.io](https://www.ransomlook.io/) - Open-source project providing real-time ransomware intelligence
 - [opensourcemalware.com](https://opensourcemalware.com/) - A community database, API and collaboration platform to help identify and protect against open-source malware
 - [IPGeolocation.io](https://ipgeolocation.io/) - Accurate IP Geolocation API and Databases with Threat Intelligence
-- [Living Off Trusted Sites (LOTS) Project](https://lots-project.com/) - Cataloging how cyber attackers abuse legitimate platforms like GitHub or Google Docs to host malware, C2, or exfiltrate data
 - [lolrmm.io](https://lolrmm.io/) - Curated list of Remote Monitoring and Management (RMM) tools that could potentially be abused by threat actors
 - [Living Off The WebHooks](https://lotwebhooks.github.io/) - Community-driven project documenting webhooks that may be exploited for data exfiltration and C2 communications
 - [LOLEXFIL](https://lolexfil.github.io/) - Reference for data exfiltration methods using trusted tools
 - [KleenScan](https://kleenscan.biz/index) - Analyze files to detect malware. Analyze URLs, domains, and IPs to detect malware and blacklist status
 - [ClawSearch](https://clawsearch.cc) - Security-first AI agent skill search engine. Find safe skills with Trust Score, 10-language search and pre-install security check
 - [detection.wiki](https://detection.wiki/) - Detection Rule and Telemetry Catalog
-- [Malwagon](https://malwagon.com) - Search detonated malware samples by hash, IP, domain, URL, mutex, registry key or JA3/JA4
 - [Scamalytics](https://scamalytics.com) - IP address fraud scoring with VPN, proxy and TOR detection
 - [isMalicious](https://ismalicious.com/) - Check the reputation of IP addresses, domains, URLs and file hashes
 - [Orca AI Incident Archive](https://www.orcarouter.ai/incident-archive) - Search and filter real-world AI agent security events by type, severity and confirmed harm
@@ -689,7 +672,6 @@ These can be useful for osint and social engineering.
 - [Addresses.com](https://www.addresses.com/) - Free People Search and Public Information Search Engine
 - [Advanced Background Checks](https://www.advancedbackgroundchecks.com/) - Free People Search
 - [Yasni](http://www.yasni.com/) - Search phone, email, address for any name. News, pictures & links for any person. Find anyone on the internet with the world's largest free people search
-- [USA Data Search](https://usa-official.com/) - The USA official website provides access to public data that can be searched and viewed by anyone
 - [AnyWho](https://www.anywho.com/) - Finding People, Places, and Businesses
 - [Lullar](https://com.lullar.com/) - Profile Search by Email, First Last Name or Username
 - [Ancestry](https://www.ancestry.com/search/) - The largest for-profit genealogy company in the world, it operates a network of genealogical, historical records, and related genetic genealogy websites
@@ -741,16 +723,34 @@ make, model, year of manufacture, engine size and all available information
 
 <!-- markdown-link-check-disable -->
 
-- [DNS.BufferOver.run](https://dns.bufferover.run/)
 - [NetoGraph](https://netograph.io/) - Captures and indexes detailed, low-level snapshots of website behaviour
 - [Hashdd](https://hashdd.com/) - Known Good Cryptographic Hashes
 - [CVE Trends](https://cvetrends.com/) - Monitor trending CVEs in real-time; crowdsourced intel sourced from Twitter, NIST NVD, Reddit, and GitHub
+- [Rescure](https://rescure.me/) - Curated cyber threat intelligence for everyone
+- [ScanFactory](https://in.scanfactory.io/cvemon.html) - Realtime Security Monitoring
+- [overcast-security.com](https://overcast-security.com/) - We make tracking your external attack surface easy
+- [BGPview](https://bgpview.io/) - Debug and investigate information about IP addresses, ASN, IXs, BGP, ISPs, Prefixes and Domain names
+- [Infoga.io](https://www.infoga.io/) - Find out all email for a certain domain using search engines
+- [Argos OSINT Dominio](https://argos-osint.com/dominio/) - Free unified domain intel dashboard combining WHOIS/RDAP, DoH DNS resolution and subdomain enumeration
+- [360 PassiveDNS.CN](https://passivedns.cn/) - Biggest public available db in China designed for security and research purpose
+- [BugMeNot](https://bugmenot.com/) - Find and share logins
+- [ntlm.pw](https://ntlm.pw/) - Instantly look up NTLM hashes and resolve them to plaintext passwords using our database with 8B+ entries
+- [BreachForums](https://breachforums.st/) - Breaches, Data leaks, databases and more
+- [Venacus](https://venacus.com/) - Search across 70+ TB of data breaches and leaked documents
+- [darkwebdaily.live](https://darkwebdaily.live/) - A Smarter Way to Navigate the Darknet
+- [Reverse Phone Lookup](https://www.reversephonecheck.com/) - Reverse phone number lookup with millions of listings including name or address
+- [ThreatCrowd](https://threatcrowd.org/) - A Search Engine for Threats
+- [filesec.io](https://filesec.io/) - Latest file extensions being used by attackers
+- [scamdb.net](https://www.scamdb.net/) - Report and Search Online Scams
+- [Living Off Trusted Sites (LOTS) Project](https://lots-project.com/) - Cataloging how cyber attackers abuse legitimate platforms like GitHub or Google Docs to host malware, C2, or exfiltrate data
+- [Malwagon](https://malwagon.com) - Search detonated malware samples by hash, IP, domain, URL, mutex, registry key or JA3/JA4
+- [USA Data Search](https://usa-official.com/) - The USA official website provides access to public data that can be searched and viewed by anyone
+- [DNS.BufferOver.run](https://dns.bufferover.run/)
 - [CTSearch](https://ui.ctsearch.entrust.com/ui/ctsearchui) - Certificate Transparency Search Tool
 - [FacebookCT](https://developers.facebook.com/tools/ct/search/) - Search for certificates issued for a given domain and subscribe to notifications from Facebook regarding new certificates
 - [certs.io](https://certs.io/) - Search TLS certificates across the internet
 - [Riddler](https://riddler.io/) - Allows you to search in a high quality dataset
 - [AskDNS](https://askdns.com/) - Lookup Connected Domain Names and IP Addresses
-- [Rescure](https://rescure.me/) - Curated cyber threat intelligence for everyone
 
 <!-- markdown-link-check-enable -->
 
