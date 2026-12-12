@@ -726,7 +726,7 @@ make, model, year of manufacture, engine size and all available information
 ### Unclassified
 
 - [DorkSearch](https://dorksearch.com/) - Speed up your Dorking
-- [usersearch.org](https://usersearch.org/) - Find someone by username or email on Social Networks, Dating Sites, Forums, Crypto Forums, Chat Sites and Blogs
+- [UserSearch.com](https://usersearch.com/) - Find someone by username or email on Social Networks, Dating Sites, Forums, Crypto Forums, Chat Sites and Blogs
 - [Wappalyzer](https://www.wappalyzer.com/) - Instant access to website technology stacks, company and contact details, social media profiles, email verification and more
 - [Awakari](https://awakari.com) - Real-Time Search from unlimited sources like RSS, Fediverse, Telegram, etc. Filter events by keywords, numeric conditions, condition groups
 - [CanIUse.com](https://caniuse.com/) - Browser support tables for modern web technologies
