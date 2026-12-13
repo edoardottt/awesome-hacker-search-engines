@@ -711,6 +711,7 @@ These can be useful for osint and social engineering.
 - [TwitterAPI.io](https://twitterapi.io/) - Search public X (Twitter) posts by keyword, user and date, and look up public profiles, followers and followings
 - [twtData](https://twtdata.com/) - Export the followers, following and tweets of public X (Twitter) accounts to CSV, by handle, keyword or hashtag
 - [Face2social](https://face2social.com/) - Face recognition search engine that finds matching public profiles on Instagram, Facebook, TikTok and X
+- [Proofile](https://proofile.ai/) - AI-assisted public-records, social profile, and business due diligence search engine with free previews
 
 ### Vehicle
 
