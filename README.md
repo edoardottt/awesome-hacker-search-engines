@@ -111,6 +111,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [BaseFortify.eu](https://basefortify.eu/) - Monitor software vulnerabilities with CVE matching, exploit risk alerts, and mitigation guidance
 - [PatchBell](https://patchbell.com/) - Look up which version fixes a vulnerability, per distro and host, with official sources checked line by line
 - [PatchWindow](https://patchwindow.com/) - Time-to-exploit research for every CVE in the CISA Known Exploited Vulnerabilities catalog from 2019 onwards
+- [vimplement CISA KEV & NVD CVE Lookup](https://vimplement-tools.pages.dev/cve-kev-lookup/) - Search US CISA Known Exploited Vulnerabilities and NIST NVD CVE 2.0 with automatic KEV cross-enrichment, CVSS scores, and ransomware campaign flags
 
 ### Exploits
 
