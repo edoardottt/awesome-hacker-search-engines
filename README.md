@@ -304,6 +304,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [Profundis](https://profundis.io/tools/subdomains) - Find subdomains from indexed DNS records, with downloadable results and API access
 - [PendingDelete.net](https://pendingdelete.net/) - Search domains in redemption and pending delete, with registry-confirmed drop times, WHOIS/RDAP lookups and free daily drop lists
 - [Karma.Domains](https://karma.domains/) - Search 13M+ expired, auction and backorder domains from 40 sources, with Wayback Machine history, WHOIS, DNS and domain age lookups
+- [Real Data](https://realdatahq.com/companies-using) - Search websites by the technology they run, and see the tech stack, email provider, SPF and DMARC of any domain (paid)
 
 ### URLs
 
