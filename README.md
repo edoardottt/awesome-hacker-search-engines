@@ -321,6 +321,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [TinyScan](https://www.tiny-scan.com/) - Effortlessly Dive into URL Details
 - [urldna.io](https://urldna.io/) - Unleash website insights! urldna.io analyzes data, monitors brands and exposes security risks
 - [ScanMalware](https://scanmalware.com/) - Scans URLs in a sandboxed browser and indexes the results for search by domain, IP, ASN, JARM and favicon hash
+- [FormGuard Lookalike Domain Checker](https://formguard.org/tools/lookalike-domain-checker/) - Free check of which typo and lookalike versions of a domain are registered, have a website or can receive email
 
 ### DNS
 
@@ -352,6 +353,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [dnsaudit.io](https://dnsaudit.io/) - Find DNS misconfigurations, risks and security gaps
 - [WebToolBench DNS Checker](https://www.webtoolbench.com/dns-checker) - Free DNS lookup for A, MX, TXT, NS, CNAME, SOA and CAA records, queried live from the authoritative nameservers
 - [Pharos Email Domain Health](https://pharos.email/tools/domain-health) - Check SPF, DKIM, DMARC, BIMI, MX and reverse DNS records of a domain in one pass
+- [FormGuard Email & DNS Tools](https://formguard.org/tools/) - Free email setup (SPF, DKIM, DMARC), blacklist, reverse DNS, MX lookup and DNS propagation checks, no signup
 
 ### Certificates
 
