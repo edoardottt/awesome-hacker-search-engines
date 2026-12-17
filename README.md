@@ -627,6 +627,7 @@ These can be useful for osint and social engineering.
 - [Arquivo](https://arquivo.pt/) - Non-profit service that maintains information published on the web of interest to the Portuguese community
 - [Archive-It](https://archive-it.org/) - An archive of digital government and non-government organization (NGO) documents and reports
 - [HAW](https://haw.nsk.hr/en/) - Croatian Web Archive
+- [Deleted Tweets Finder](https://deletedtweetsfinder.com/) - Search archived and deleted public X (Twitter) posts across merged Wayback Machine hosts (`twitter.com`, `x.com`, `mobile.twitter.com`) with live deletion verification, Snowflake UTC decoding, and offline evidence exports
 
 ### Files
 
