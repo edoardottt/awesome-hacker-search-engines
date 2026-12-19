@@ -272,6 +272,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [SynapsInt](https://synapsint.com/) - The unified OSINT research tool
 - [statscrop.com](https://www.statscrop.com/) - Millions of amazing websites across the web are being analyzed with StatsCrop
 - [securityheaders.com](https://securityheaders.com/) - Scan your site now
+- [es-chromium web scan](https://eyalsec.com/tools/es-chromium) - Scan a page you may test for DOM XSS: shows where URL data reaches HTML or script
 - [visualsitemapper.com](http://www.visualsitemapper.com/) - Create a visual map of your site
 - [similarweb.com](https://www.similarweb.com/) - The easiest and fastest tool to find out what's really going on online
 - [buckets.grayhatwarfare.com](https://buckets.grayhatwarfare.com/) - Public buckets
