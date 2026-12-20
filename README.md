@@ -248,6 +248,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [Mailboxvalidator](https://www.mailboxvalidator.com/) - Secure and reliable email validation service to check for invalid email addresses
 - [ContactOut](https://contactout.com/) - Most accurate email finder for personal and work email outreach
 - [validemail.io](https://validemail.io/) - Validate email addresses for deliverability with our Email Validation API
+- [ScrapingRabbit Email Verifier](https://scrapingrabbit.com/free-tools/email-verifier) - Check an email address for valid format, working mail servers, disposable domains and role addresses
 - [Predicta Search](https://www.predictasearch.com/) - Reverse lookup search engine for email and phone numbers
 - [Infoga.io](https://www.infoga.io/) - Find out all email for a certain domain using search engines
 - [icypeas](https://www.icypeas.com/) - Find and verify professional email addresses, enrich leads with accurate data, and identify LinkedIn profiles at scale
