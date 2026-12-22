@@ -414,6 +414,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [Snusbase](https://snusbase.com/) - Stay on top of the latest database breaches
 - [Weleakinfo](https://weleakinfo.io/) - View dehashed breached databases
 - [breachdirectory.org](https://breachdirectory.org/) - Check if your information was exposed in a data breach
+- [LeakAlert](https://leakalert.net/) - Check if an email appears in data breaches or stealer logs and see which sites it leaked from, free with no signup
 - [BreachForums](https://breachforums.st/) - Breaches, Data leaks, databases and more
 - [Siph0n Breach DB (onionsite)](siphondkh34l5vki.onion/) - Breaches, Data leaks, Exploits
 - [Exposed Forum](https://exposed.vc/) - The premier Databreach discussion & leaks forum
