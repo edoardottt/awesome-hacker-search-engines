@@ -389,6 +389,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [Hashes.com](https://hashes.com/en/decrypt/hash) - Decrypt and crack your MD5, SHA1, SHA256, MySQL, MD5 Email, SHA256 Email, and NTLM hashes for free online
 - [Hashmob](https://hashmob.net/search) - The Largest Password Recovery Community
 - [WhiteIntel](https://whiteintel.io/) - Check if a company or its customers was victim of an information stealer malware
+- [ntlm.pw](https://ntlm.pw/) - Instantly look up NTLM hashes and resolve them to plaintext passwords using our database with 8B+ entries
 - [Hudson Rock](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools) - Use Hudson Rock’s free cybercrime intelligence tools to learn how compromised credentials are impacting your business
 - [hackedlist.io](https://hackedlist.io/) - Enter your domain to find credentials compromised by info-stealer malware
 - [HaveIBeenSold](https://haveibeensold.app/) - Lets you find out whether or not your email has been sold to third parties
@@ -734,7 +735,6 @@ make, model, year of manufacture, engine size and all available information
 - [Argos OSINT Dominio](https://argos-osint.com/dominio/) - Free unified domain intel dashboard combining WHOIS/RDAP, DoH DNS resolution and subdomain enumeration
 - [360 PassiveDNS.CN](https://passivedns.cn/) - Biggest public available db in China designed for security and research purpose
 - [BugMeNot](https://bugmenot.com/) - Find and share logins
-- [ntlm.pw](https://ntlm.pw/) - Instantly look up NTLM hashes and resolve them to plaintext passwords using our database with 8B+ entries
 - [BreachForums](https://breachforums.st/) - Breaches, Data leaks, databases and more
 - [Venacus](https://venacus.com/) - Search across 70+ TB of data breaches and leaked documents
 - [darkwebdaily.live](https://darkwebdaily.live/) - A Smarter Way to Navigate the Darknet
