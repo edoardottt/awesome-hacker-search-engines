@@ -495,6 +495,7 @@ These can be useful for osint and social engineering.
 - [AnyWho Phone Lookup](https://www.anywho.com/reverse-phone-lookup/) - Find out information associated with a phone number
 - [Radaris Phone Lookup](https://radaris.com/#findPhoneH) - Look up any phone number to see its owner and identify who's calling or texting you
 - [Reverse Phone Lookup](https://www.reversephonecheck.com/) - Reverse phone number lookup with millions of listings including name or address
+- [BulkPhoneValidator](https://bulkphonevalidator.com/) - Free browser phone validator, carrier OCN, cell/landline & VoIP/TextNow risk lookup (245+ countries, 364K+ NANPA/CNAC exchanges)
 
 ### Images
 
