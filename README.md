@@ -325,6 +325,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 ### DNS
 
 - [DNSDumpster](https://dnsdumpster.com/) - DNS recon & research, find & lookup dns records
+- [DMARCPulse](https://getdmarcpulse.com/) - Live DMARC, SPF (10-lookup count), DKIM, BIMI, and MX DNS posture lookup
 - [Chaos](https://chaos.projectdiscovery.io/#/) - Enhance research and analyse changes around DNS for better insights
 - [RapidDNS](https://rapiddns.io/) - DNS query tool which make querying subdomains or sites of a same ip easy
 - [DNSdb](https://docs.farsightsecurity.com/#dnsdb) - Passive DNS historical database
