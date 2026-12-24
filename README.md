@@ -406,6 +406,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [NiamonX PwnedLookup](https://niamonx.io/) - AI-powered platform for credential leak monitoring, infostealer intelligence and breach investigations
 - [Lunar Cyber](https://lunarcyber.com/) - Free, enterprise-grade, compromised-credentials monitoring platform, available to every company
 - [BreachDetect](https://breachdetect.net/) - Stealer-log and data breach search for companies by email, domain, username, password, IP or website, with a free no-signup domain check
+- [OffSeq Breach](https://breach.offseq.com/) - Check a domain or email address against leaked credentials from breach datasets, forums and Telegram channels
 
 ### Leaks
 
