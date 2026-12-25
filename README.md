@@ -615,6 +615,7 @@ These can be useful for osint and social engineering.
 - [isMalicious](https://ismalicious.com/) - Check the reputation of IP addresses, domains, URLs and file hashes
 - [Orca AI Incident Archive](https://www.orcarouter.ai/incident-archive) - Search and filter real-world AI agent security events by type, severity and confirmed harm
 - [Whatoblock](https://whatoblock.com/) - Live threat intelligence from honeypot sensors: search scanners, botnet C2, proxies, Tor exits and DDoS sources by IP, port, ASN and country
+- [Threat Landscape](https://threatlandscape.io/) - Search threat reports, ransomware leak-site claims and IOCs by threat actor, malware, CVE or ATT&CK technique
 
 ### Web History
 
