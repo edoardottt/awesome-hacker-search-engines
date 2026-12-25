@@ -711,6 +711,7 @@ These can be useful for osint and social engineering.
 - [twtData](https://twtdata.com/) - Export the followers, following and tweets of public X (Twitter) accounts to CSV, by handle, keyword or hashtag
 - [Face2social](https://face2social.com/) - Face recognition search engine that finds matching public profiles on Instagram, Facebook, TikTok and X
 - [SocialFetch](https://www.socialfetch.dev/) - Social media scraping API across 88 platforms: live profiles, posts, transcripts and metrics as JSON
+- [WhiteBridge AI](https://whitebridge.ai/) - People search engine aggregating 100+ public sources (social profiles, web photos, news, adverse media and breach records) into source-linked reports and a REST API
 
 ### Vehicle
 
