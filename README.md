@@ -364,6 +364,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [certificatedetails](https://certificatedetails.com/) - Online certificate viewer. Inspect and download certificates from your browser
 - [ODIN Certificates Search](https://getodin.com/search/certificates) - ODIN Certificates Search
 - [ctlogs.dev](https://ctlogs.dev) - Find TLS/SSL certificates by domain, organization, serial, or fingerprint
+- [NyxGuard](https://platform.nyxsynth.com/nyxguard) - Live TLS and post-quantum readiness scanner that inspects domain X.509 certificates and cipher suites and exports CycloneDX 1.6 CBOM JSON
 
 ### WiFi Networks
 
