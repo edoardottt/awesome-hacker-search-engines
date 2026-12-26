@@ -364,6 +364,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [certificatedetails](https://certificatedetails.com/) - Online certificate viewer. Inspect and download certificates from your browser
 - [ODIN Certificates Search](https://getodin.com/search/certificates) - ODIN Certificates Search
 - [ctlogs.dev](https://ctlogs.dev) - Find TLS/SSL certificates by domain, organization, serial, or fingerprint
+- [Titanward](https://titanward.eu/free-assessment) - Passive TLS certificate chain, 2027 P-256 distrust cliff, hybrid post-quantum TLS, DMARC/SPF, security headers, and CT shadow-subdomain check (no signup required)
 
 ### WiFi Networks
 
