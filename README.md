@@ -257,7 +257,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 
 - [PhoneBook](https://phonebook.cz/) - Lists all domains, email addresses, or URLs for the given input domain
 - [IntelligenceX](https://intelx.io/) - Search engine and data archive
-- [Omnisint](https://omnisint.io/subdomain-enumeration) - Subdomain enumeration
+- [DomainKits Subdomain Finder](https://domainkits.com/tools/subdomains) - Subdomains of a domain from CT logs and public DNS records since 2014, with first seen dates
 - [RobTex](https://www.robtex.com/) - Various kinds of research of IP numbers, Domain names, etc
 - [CentralOps - DomainDossier](https://centralops.net/co/DomainDossier.aspx) - Investigate domains and IP addresses
 - [DomainIQ](https://www.domainiq.com/) - Comprehensive Domain Intelligence
@@ -328,7 +328,6 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [Chaos](https://chaos.projectdiscovery.io/#/) - Enhance research and analyse changes around DNS for better insights
 - [RapidDNS](https://rapiddns.io/) - DNS query tool which make querying subdomains or sites of a same ip easy
 - [DNSdb](https://docs.farsightsecurity.com/#dnsdb) - Passive DNS historical database
-- [Omnisint](https://omnisint.io/reverse-dns-lookup) - Reverse DNS lookup
 - [HackerTarget](https://hackertarget.com/ip-tools/) - Collect information about IP Addresses, Networks, Web Pages and DNS records
 - [passivedns.mnemonic.no](https://passivedns.mnemonic.no/) - Web interface for querying passive DNS data collected in our malware lab
 - [ptrarchive.com](http://ptrarchive.com/) - Over 230 billion reverse DNS entries from 2008 to the present
