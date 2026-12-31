@@ -639,6 +639,7 @@ These can be useful for osint and social engineering.
 - [UVRX Search](http://www.uvrx.com/) - Most comprehensive online file storage search engine
 - [filesearch.link](https://filesearch.link/) - You can search archives, programs, videos, music, books and more
 - [RapidGators Search](https://rapidgators.net/file-search/) - Search for files stored on the rapidgator cloud
+- [DirHaven](https://dirhaven.com/) - Search engine for open directories, by filename or topic
 
 ### Surveillance cameras
 
