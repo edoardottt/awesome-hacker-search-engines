@@ -184,6 +184,7 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 - [db-ip](https://db-ip.com/) - IP geolocation API and database
 - [pureip.app](https://pureip.app) - IP lookups, website egress routing, WebRTC checks, global Ping, service status and WHOIS lookups
 - [IP99](https://ip99.com) - IP risk scoring, proxy/VPN/datacenter detection and geolocation API, with passive DNS and certificate transparency
+- [IPWho.org](https://www.ipwho.org/) - IP geolocation API on an independent network of 16 origin cities on 6 continents, with every data field on every plan (location, ASN, ISP, organisation) and a free plan of 2,000 lookups a day
 
 ### Code
 
